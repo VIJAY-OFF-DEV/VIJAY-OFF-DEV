@@ -1,4 +1,3 @@
- 
 <!--
 ╔══════════════════════════════════════════════════════╗
 ║                 VIJAY.EXE — PROFILE                  ║
@@ -54,17 +53,9 @@ My work revolves around one idea:
 
 Currently developing my skills, experimenting with intelligent systems and building **AURA LABS** — my vision for AI products, software solutions and technological innovation.
 
-```bash
-$ whoami
-
-Vijay
-AI Developer
-Founder @ AURA LABS
-
-$ mission
-
-BUILD > EXPERIMENT > IMPROVE > REPEAT
-```
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=1000&color=FF6B35&background=0D0D0DFF&multiline=true&repeat=false&width=720&height=200&lines=%24+whoami;Vijay;;%24+role;AI+Developer+%7C+Founder+%40+AURA+LABS;;%24+mission;BUILD+%3E+EXPERIMENT+%3E+IMPROVE+%3E+REPEAT" alt="Terminal: Vijay, AI Developer, Founder at AURA LABS"/>
+</div>
 
 ---
 
@@ -279,17 +270,11 @@ Run the workflow once from GitHub Actions.
 
 <br/><br/>
 
-```text
-╔══════════════════════════════════════╗
-║                                      ║
-║          SYSTEM: VIJAY.EXE           ║
-║          STATUS: BUILDING            ║
-║          VISION: UNLIMITED           ║
-║                                      ║
-║       IDEAS INTO INTELLIGENCE.       ║
-║                                      ║
-╚══════════════════════════════════════╝
-```
+<img src="https://img.shields.io/badge/SYSTEM-VIJAY.EXE-FF5722?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/STATUS-BUILDING-FF5722?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/VISION-UNLIMITED-FF5722?style=for-the-badge&labelColor=080808"/>
+
+<img width="70%" src="https://capsule-render.vercel.app/api?type=rect&height=64&color=0:050505,50:9A3412,100:FF5A1F&text=IDEAS%20INTO%20INTELLIGENCE&fontSize=20&fontColor=FFFFFF&fontAlignY=50" alt="Ideas into intelligence"/>
 
 ### THE NEXT VERSION IS ALWAYS IN DEVELOPMENT.
 
