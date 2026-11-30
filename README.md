@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050505,40:17100D,75:9A3412,100:FF5A1F&text=VIJAY.EXE&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20WHAT%20COMES%20NEXT&descSize=14&descAlignY=60&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050505,40:17100D,75:9A3412,100:FF5A1F&text=VIJAY.G&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=ENGINEERING%20WHAT%20COMES%20NEXT&descSize=14&descAlignY=60&animation=fadeIn"/>
 
 <br/>
 
