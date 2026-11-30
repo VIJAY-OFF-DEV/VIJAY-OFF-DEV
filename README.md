@@ -270,7 +270,7 @@ Run the workflow once from GitHub Actions.
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-VIJAY.EXE-FF5722?style=for-the-badge&labelColor=080808"/>
+<img src="https://img.shields.io/badge/SYSTEM-VIJAY.G-FF5722?style=for-the-badge&labelColor=080808"/>
 <img src="https://img.shields.io/badge/STATUS-BUILDING-FF5722?style=for-the-badge&labelColor=080808"/>
 <img src="https://img.shields.io/badge/VISION-UNLIMITED-FF5722?style=for-the-badge&labelColor=080808"/>
 
