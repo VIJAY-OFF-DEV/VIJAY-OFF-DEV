@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0A1E,50:6A0DAD,100:C084FC&height=220&section=header&text=Vijay&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20%26%20Data%20Science%20%C2%B7%20Full-Stack%20%C2%B7%20Founder&descAlignY=58&descSize=22"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&multiline=true&width=800&height=90&lines=%3E+Engineering+intelligent+systems+that+ship;%3E+Founder+%40+AURA+LABS+%E2%80%94+building+AI-first+products;%3E+B.Tech+AI+%26+Data+Science+%C2%B7+Python+%C2%B7+Web+%C2%B7+ML" alt="Typing introduction"/>
+<img src="assets/hero.svg" width="100%" alt="Vijay, AI and Data Science Engineer, animated banner"/>
 
 <br/>
 
@@ -10,27 +8,47 @@
 <a href="https://github.com/vijay-off-dev?tab=repositories"><img src="https://img.shields.io/github/stars/vijay-off-dev?style=for-the-badge&color=A78BFA&labelColor=0F0A1E&logo=github&logoColor=white" alt="GitHub stars"/></a>
 <img src="https://komarev.com/ghpvc/?username=vijay-off-dev&style=for-the-badge&color=9333EA&label=PROFILE+VIEWS" alt="Profile views"/>
 
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=A78BFA&center=true&vCenter=true&multiline=true&width=800&height=90&lines=%3E+Engineering+intelligent+systems+that+ship;%3E+Founder+%40+AURA+LABS+%E2%80%94+building+AI-first+products;%3E+B.Tech+AI+%26+Data+Science+%C2%B7+Python+%C2%B7+Web+%C2%B7+ML" alt="Typing introduction"/>
+
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## About
 
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0A1E,50:4C1D95,100:8B5CF6&height=135&section=header&text=Vijay%20%C2%B7%20AURA%20LABS&fontSize=30&fontColor=FFFFFF&fontAlignY=45&desc=Applied%20AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full-Stack%20Product%20Engineering&descSize=14&descColor=DDD6FE&descAlignY=68&animation=twinkling" width="100%" alt="About header animation"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=760&height=42&lines=AI+%26+Data+Science+Engineer+%C2%B7+Founder+%40+AURA+LABS;Turning+ML+%26+automation+into+real+web+products;Shipping+fast+with+clarity%2C+speed+%26+craft" alt="About status animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ROLE-AI%20%26%20ML%20Builder-8B5CF6?style=for-the-badge&labelColor=0F0A1E" alt="Role"/>
+<img src="https://img.shields.io/badge/VENTURE-AURA%20LABS-9333EA?style=for-the-badge&labelColor=0F0A1E" alt="Venture"/>
+<img src="https://img.shields.io/badge/FOCUS-Applied%20AI%20%26%20Web-A78BFA?style=for-the-badge&labelColor=0F0A1E" alt="Focus"/>
+<img src="https://img.shields.io/badge/STATUS-Building%20%26%20Shipping-7C3AED?style=for-the-badge&labelColor=0F0A1E" alt="Status"/>
+
+</div>
+
+<br/>
+
 ```javascript
 const vijay = {
-  role:        "AI & Data Science Engineer",
-  education:   "B.Tech, Artificial Intelligence & Data Science (Year 3)",
-  focus:       ["Applied AI", "Machine Learning", "NLP", "Full-Stack Web"],
-  founder:     "AURA LABS",
-  currently:   "Building AI-powered digital products and developer tools",
-  philosophy:  "Learn → Build → Innovate → Scale",
-  openTo:      ["Collaborations", "Open-source work", "Internships", "Startup partnerships"],
+  role:       "AI & Data Science Engineer · Founder @ AURA LABS",
+  education:  "B.Tech, Artificial Intelligence & Data Science (Year 3)",
+  building:   ["AI Agents & Automation", "ML Pipelines", "Web Products"],
+  stack:      ["Python", "JavaScript", "HTML/CSS", "AI/ML"],
+  philosophy: "Think Beyond · Build What's Next · Ship Fast",
+  openTo:     ["Startup collabs", "Open-source", "Internships", "Product builds"]
 };
 ```
 
-I design and build intelligent software end to end, from data pipelines and machine learning models to production-ready web interfaces. My work sits at the intersection of applied AI and product engineering, with a bias toward shipping things people actually use.
+I design and build intelligent software end to end—from data pipelines and machine learning models to dark-themed, production-ready web products under **AURA LABS**. My work sits at the intersection of applied AI, automation, and sharp product engineering, with a bias toward shipping things real people actually use.
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Tech Stack
 
@@ -46,7 +64,7 @@ I design and build intelligent software end to end, from data pipelines and mach
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Featured Work
 
@@ -83,7 +101,7 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Engineering Principles
 
@@ -92,7 +110,7 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 - **Data-informed decisions.** Models and metrics guide the product, not assumptions.
 - **Security and maintainability by default.** Built to last beyond the first release.
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## GitHub Analytics
 
@@ -108,7 +126,7 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Contribution Activity
 
@@ -122,14 +140,7 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 </div>
 
-<!--
-SETUP (Contribution Snake):
-1. Create .github/workflows/snake.yml using the Platane/snk GitHub Action.
-2. Generate the snake SVG and publish it to the "output" branch.
-3. Enable write permissions under Settings > Actions > General > Workflow permissions.
--->
-
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## Let's Connect
 
@@ -143,14 +154,12 @@ SETUP (Contribution Snake):
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 <div align="center">
 
 **Learn. Build. Innovate. Scale.**
 
 <sub>Thanks for visiting. If you're working on something interesting in AI or product engineering, I'd love to hear about it.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:6A0DAD,100:0F0A1E&height=120&section=footer"/>
 
 </div>
