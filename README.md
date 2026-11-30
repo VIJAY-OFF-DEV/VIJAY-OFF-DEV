@@ -1,4 +1,4 @@
-<!--
+.<!--
 ╔══════════════════════════════════════════════════════╗
 ║                 VIJAY.G — PROFILE                  ║
 ║             CINEMATIC DEVELOPER IDENTITY             ║
@@ -284,4 +284,4 @@ Run the workflow once from GitHub Actions.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:FF5722,45:9A3412,100:050505"/>
 
-<!-- END OF VIJAY.EXE -->
+<!-- END OF VIJAY.G -->
