@@ -35,7 +35,7 @@
 
 <br/>
 
-```javascript
+```jss
 <img src="https://raw.githubusercontent.com/VIJAY-OFF-DEV/VIJAY-OFF-DEV/main/Assest/Vijay-code.svg" alt="const vijay profile object" />
 ```
 
