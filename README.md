@@ -35,9 +35,9 @@
 
 <br/>
 
-```jss
+
 <img src="https://raw.githubusercontent.com/VIJAY-OFF-DEV/VIJAY-OFF-DEV/main/Assest/Vijay-code.svg" alt="const vijay profile object" />
-```
+
 
 I design and build intelligent software end to end—from data pipelines and machine learning models to dark-themed, production-ready web products under **AURA LABS**. My work sits at the intersection of applied AI, automation, and sharp product engineering, with a bias toward shipping things real people actually use.
 
