@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/Hero1.svg" width="100%" alt="Vijay, AI and Data Science Engineer, animated banner"/>
+<img src="Assets/Hero1.svg" width="100%" alt="Vijay, AI and Data Science Engineer, animated banner"/>
 
 <br/>
 
