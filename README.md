@@ -109,13 +109,13 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vijay-off-dev&show_icons=true&theme=tokyonight&hide_border=true&title_color=A78BFA&icon_color=8B5CF6&count_private=true" alt="GitHub stats"/>
+<!-- Stats card moved off the rate-limited github-readme-stats.vercel.app instance -->
+<img width="49%" src="https://gh-stats.com/api/vijay-off-dev" alt="GitHub stats"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijay-off-dev&layout=compact&theme=tokyonight&hide_border=true&title_color=A78BFA" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="49%" src="https://github-profile-trophy.vercel.app/?username=vijay-off-dev&theme=flat-square&no-frame=true&column=4" alt="GitHub trophies"/>
-<img width="49%" src="https://streak-stats.demolab.com?user=vijay-off-dev&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C084FC&currStreakLabel=A78BFA" alt="Contribution streak"/>
+<img width="60%" src="https://streak-stats.demolab.com?user=vijay-off-dev&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C084FC&currStreakLabel=A78BFA" alt="Contribution streak"/>
 
 </div>
 
@@ -124,10 +124,6 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 ## Contribution Activity
 
 <div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vijay-off-dev&bg_color=0F0A1E&color=C4B5FD&line=8B5CF6&point=C084FC&area=true&hide_border=true" alt="Contribution graph"/>
-
-<br/><br/>
 
 <img width="100%" src="https://raw.githubusercontent.com/vijay-off-dev/vijay-off-dev/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation"/>
 
@@ -139,6 +135,7 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 <div align="center">
 
+<!-- TODO: replace YOUR_LINKEDIN, YOUR_X_USERNAME and YOUR_EMAIL with real values -->
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://x.com/YOUR_X_USERNAME"><img src="https://img.shields.io/badge/X-Follow-171717?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 <a href="https://instagram.com/motoverse__official"><img src="https://img.shields.io/badge/Instagram-Follow-C084FC?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
