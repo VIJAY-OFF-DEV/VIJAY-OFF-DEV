@@ -107,7 +107,7 @@
 
   <!-- Title -->
   <text x="330" y="100" font-family="'Segoe UI', Arial, sans-serif" font-size="46" font-weight="700" fill="url(#tg)">
-    Vijay · AURA LABS
+    Vijay · Gunasekaran 
     <animate attributeName="opacity" values="0;1" dur="1s" fill="freeze"/>
   </text>
   <text x="332" y="133" font-family="'Segoe UI', Arial, sans-serif" font-size="18" fill="#c4b5fd">
