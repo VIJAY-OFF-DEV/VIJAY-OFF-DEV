@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0A1E,50:4C1D95,100:8B5CF6&height=135&section=header&text=Vijay%20%C2%B7%20AURA%20LABS&fontSize=30&fontColor=FFFFFF&fontAlignY=45&desc=Applied%20AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full-Stack%20Product%20Engineering&descSize=14&descColor=DDD6FE&descAlignY=68&animation=twinkling" width="100%" alt="About header animation"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0A1E,50:4C1D95,100:8B5CF6&height=135&section=header&text=Vijay%20%C2%B7%20&fontSize=30&fontColor=FFFFFF&fontAlignY=45&desc=Applied%20AI%20%C2%B7%20Machine%20Learning%20%C2%B7%20Full-Stack%20Product%20Engineering&descSize=14&descColor=DDD6FE&descAlignY=68&animation=twinkling" width="100%" alt="About header animation"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=760&height=42&lines=AI+%26+Data+Science+Engineer+%C2%B7+Founder+%40+AURA+LABS;Turning+ML+%26+automation+into+real+web+products;Shipping+fast+with+clarity%2C+speed+%26+craft" alt="About status animation"/>
 
