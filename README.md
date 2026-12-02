@@ -96,17 +96,6 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## Currently Building
-
-<!-- Edit these lines to match what you're really working on -->
-
-- **AURA LABS website** — a dark-themed, production-ready site for the venture ([aura-labs-website-draft](https://github.com/VIJAY-OFF-DEV/aura-labs-website-draft)).
-- **AI Resume Analyzer** — improving how candidate profiles are scored against role requirements.
-- **Learning** — deeper machine learning, plus shipping AI features into real web products.
-- **Open to** — collaborating on applied AI and product engineering projects.
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
 ## Engineering Principles
 
 - **Clarity over cleverness.** Code is read far more often than it is written.
@@ -129,6 +118,12 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijay-off-dev&layout=compact&theme=tokyonight&hide_border=true&title_color=A78BFA" width="100%" alt="Top languages"/>
 <br/><br/>
 <img src="https://streak-stats.demolab.com?user=vijay-off-dev&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C084FC&currStreakLabel=A78BFA" width="100%" alt="Contribution streak"/>
+<br/><br/>
+<img src="assets/mission-control.svg" width="100%" alt="Mission control: project progress"/>
+<br/><br/>
+<img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, now, ship"/>
+<br/><br/>
+<img src="assets/status-board.svg" width="100%" alt="Status board"/>
 </td>
 </tr>
 </table>
