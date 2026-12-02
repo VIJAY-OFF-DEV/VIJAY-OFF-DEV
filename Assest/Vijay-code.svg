@@ -61,7 +61,7 @@
       <!-- Line 7 -->
       <g opacity="0">
         <animate attributeName="opacity" from="0" to="1" begin="2.6s" dur="0.4s" fill="freeze"/>
-        <text x="90" y="314" fill="#e5e7eb" xml:space="preserve"><tspan fill="#79c0ff">openTo</tspan>:     [<tspan fill="#a5d6ff">"Startup collabs"</tspan>, <tspan fill="#a5d6ff">"Open-source"</tspan>, <tspan fill="#a5d6ff">"Internships"</tspan>, <tspan fill="#a5d6ff">"Product builds"</tspan>]</text>
+        <text x="90" y="314" fill="#e5e7eb" xml:space="preserve"><tspan fill="#79c0ff">openTo</tspan>:     [<tspan fill="#a5d6ff">"Startup collabs"</tspan>, <tspan fill="#a5d6ff">"Open-source"</tspan>, <tspan fill="#a5d6ff">"Product builds"</tspan>]</text>
       </g>
       <!-- Line 8 -->
       <g opacity="0">
@@ -71,7 +71,7 @@
     </g>
 
     <!-- Blinking cursor -->
-    <rect x="72" y="352" width="10" height="3" fill="#c084fc">
+    <rect x="72" y="452" width="20" height="3" fill="#c084fc">
       <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
     </rect>
   </g>
