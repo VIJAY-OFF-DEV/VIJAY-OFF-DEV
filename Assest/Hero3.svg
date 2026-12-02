@@ -128,12 +128,12 @@
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.5s" fill="freeze"/>
       <rect x="494" y="182" width="120" height="26" rx="13" fill="#a21caf" opacity="0.85"/>
-      <text x="554" y="199" text-anchor="middle" fill="#ffffff">AURA LABS</text>
+      <text x="554" y="199" text-anchor="middle" fill="#ffffff">ENTERPUNER</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.5s" fill="freeze"/>
       <rect x="626" y="182" width="170" height="26" rx="13" fill="none" stroke="#c084fc" stroke-width="1.5"/>
-      <text x="711" y="199" text-anchor="middle" fill="#e9d5ff">SHIPPING FAST</text>
+      <text x="711" y="199" text-anchor="middle" fill="#e9d5ff">STATUP FOUNDER</text>
     </g>
   </g>
 
