@@ -119,11 +119,11 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 <br/><br/>
 <img src="https://streak-stats.demolab.com?user=vijay-off-dev&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C084FC&currStreakLabel=A78BFA" width="100%" alt="Contribution streak"/>
 <br/><br/>
-<img src="Assets/mission-control.svg" width="100%" alt="Mission control: project progress"/>
+<img src="assets/mission-control.svg" width="100%" alt="Mission control: project progress"/>
 <br/><br/>
-<img src="Assets/terminal.svg" width="100%" alt="Terminal: whoami, now, ship"/>
+<img src="assets/terminal.svg" width="100%" alt="Terminal: whoami, now, ship"/>
 <br/><br/>
-<img src="Assets/status-board.svg" width="100%" alt="Status board"/>
+<img src="assets/status-board.svg" width="100%" alt="Status board"/>
 </td>
 </tr>
 </table>
