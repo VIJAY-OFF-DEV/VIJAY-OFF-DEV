@@ -128,7 +128,7 @@
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.5s" fill="freeze"/>
       <rect x="494" y="182" width="120" height="26" rx="13" fill="#a21caf" opacity="0.85"/>
-      <text x="554" y="199" text-anchor="middle" fill="#ffffff">ENTERPUNER</text>
+      <text x="554" y="199" text-anchor="middle" fill="#ffffff">DEVELOPER</text>
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.5s" fill="freeze"/>
