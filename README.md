@@ -96,6 +96,17 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
+## Currently Building
+
+<!-- Edit these lines to match what you're really working on -->
+
+- **AURA LABS website** — a dark-themed, production-ready site for the venture ([aura-labs-website-draft](https://github.com/VIJAY-OFF-DEV/aura-labs-website-draft)).
+- **AI Resume Analyzer** — improving how candidate profiles are scored against role requirements.
+- **Learning** — deeper machine learning, plus shipping AI features into real web products.
+- **Open to** — collaborating on applied AI and product engineering projects.
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
 ## Engineering Principles
 
 - **Clarity over cleverness.** Code is read far more often than it is written.
@@ -109,13 +120,18 @@ A performant personal portfolio showcasing projects, engineering work, and techn
 
 <div align="center">
 
-<!-- Stats card moved off the rate-limited github-readme-stats.vercel.app instance -->
-<img width="49%" src="https://gh-stats.com/api/vijay-off-dev" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijay-off-dev&layout=compact&theme=tokyonight&hide_border=true&title_color=A78BFA" alt="Top languages"/>
-
+<table>
+<tr>
+<td valign="top" width="50%">
+<img src="https://gh-stats.com/api/vijay-off-dev" width="100%" alt="GitHub stats"/>
+</td>
+<td valign="top" width="50%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijay-off-dev&layout=compact&theme=tokyonight&hide_border=true&title_color=A78BFA" width="100%" alt="Top languages"/>
 <br/><br/>
-
-<img width="60%" src="https://streak-stats.demolab.com?user=vijay-off-dev&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C084FC&currStreakLabel=A78BFA" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=vijay-off-dev&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=C084FC&currStreakLabel=A78BFA" width="100%" alt="Contribution streak"/>
+</td>
+</tr>
+</table>
 
 </div>
 
